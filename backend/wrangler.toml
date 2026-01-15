@@ -1,2 +1,3 @@
 name="reviews"
 main = "src/index.ts"
+compatibility-date = "2026-01-15"
