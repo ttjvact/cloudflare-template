@@ -1,8 +1,6 @@
 import { createApp } from "vue";
 import Main from "./Main.vue";
-//import router from './router.js'
+import router from "./router";
 
 const app = createApp(Main);
-app
-  // .use(router)
-  .mount("#app");
+app.use(router).mount("#app");
