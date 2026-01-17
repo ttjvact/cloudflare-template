@@ -1,5 +1,5 @@
 <template>
-  ver1
+  ver2
   <router-view></router-view>
 </template>
 <script setup>
