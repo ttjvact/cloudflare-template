@@ -4,7 +4,7 @@
 </template>
 <script setup>
 //<script setup lang="ts">
-const production = import.meta.env.PRODUCTION;
+const production = import.meta.env.VITE_PRODUCTION;
 console.log("production:", production);
 </script>
 <style></style>
