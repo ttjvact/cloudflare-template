@@ -11,13 +11,16 @@
 
 ## 環境変数
 
-ローカル開発時は `frontend/.env.local` に環境変数を定義し、Cloudflare では `VITE_` プレフィックス付きのキーを使用してください。
+ローカル開発時は `frontend/.env.local` に環境変数を定義します。公開テンプレートとして使う場合は、`frontend/.env.example` をコピーして `frontend/.env.local` を作成してください。
+
+Cloudflare 側では `VITE_` プレフィックス付きのキーを使用してください。
 
 例:
 
 ```env
 VITE_API_BASE_URL=https://example.com/api
 VITE_APP_TITLE=MyApp
+VITE_PRODUCTION=false
 ```
 
 ## まとめ
