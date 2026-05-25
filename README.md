@@ -28,3 +28,24 @@ VITE_APP_TITLE=MyApp
 - 監視パス: `frontend/*`
 - ローカル環境変数: `frontend/.env.local`
 - Cloudflare では `VITE_XXX` 形式を使用
+
+## Backend (Cloudflare Worker)
+
+- バックエンドは `backend` ディレクトリにあります。
+- `backend/wrangler.toml` を使って Cloudflare Worker を管理します。
+- `backend/src/index.ts` がエントリポイントです。
+- `backend` の自動デプロイを使う場合は、Cloudflare Worker 側で `backend` をプロジェクトルートにした GitHub 連携か、`wrangler deploy` を実行するワークフローが必要です。
+
+### backend の基本設定
+
+- プロジェクトルート: `backend`
+- エントリファイル: `backend/src/index.ts`
+- ビルド/デプロイ: Cloudflare Worker の設定に依存
+
+### もし GitHub Actions を使う場合
+
+- `cd backend`
+- `npm install`
+- `npx wrangler deploy`
+
+> 注意: `frontend` の Pages 自動ビルド設定とは別に、`backend` の Worker 自動デプロイ設定が必要になる場合があります。
