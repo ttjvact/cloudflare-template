@@ -7,8 +7,8 @@ type Env = {
 const app = express<Env>();
 
 app.get("/", (req, res) => {
-  res.send("hello world");
-  //   res.send(req.env.IS_PRODUCTION);
+  //   res.send("hello world");
+  res.send(req.env.IS_PRODUCTION);
 });
 
 export default app;
