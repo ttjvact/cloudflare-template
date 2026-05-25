@@ -1,9 +1,13 @@
 import express from "worker-express";
 
-const app = express();
+type Env = {
+  IS_PRODUCTION?: string | boolean;
+};
+
+const app = express<Env>();
 
 app.get("/", (req, res) => {
-  res.send("Hello World!");
+  res.send(req.env.IS_PRODUCTION);
 });
 
 export default app;

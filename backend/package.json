@@ -11,6 +11,6 @@
   },
   "dependencies": {
     "typescript": "^6.0.3",
-    "worker-express": "^0.2.0"
+    "worker-express": "^0.2.1"
   }
 }
