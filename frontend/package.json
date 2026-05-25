@@ -7,7 +7,7 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite build & wrangler pages dev dist",
     "build": "vite build",
     "preview": "vite preview"
   },
@@ -15,6 +15,7 @@
     "@vitejs/plugin-vue": "^6.0.7",
     "typescript": "^6.0.3",
     "vite": "^8.0.14",
-    "vue-router": "^5.0.7"
+    "vue-router": "^5.0.7",
+    "wrangler": "^4.94.0"
   }
 }
